@@ -1,0 +1,129 @@
+.team-main{
+	padding: 30px 0px;
+}
+
+.profile-card-5{
+    margin-top: 0px;
+	box-shadow: -18px 19px 31px rgba(0, 0, 0, 0.2);
+	background-size: cover !important;
+	height: 435px;
+	position: relative;
+	border-radius: 6px;
+}
+.profile-card-5 .card-img-block img{
+    border-radius:5px;
+    box-shadow:0 0 10px rgba(0,0,0,0.63);
+}
+.text-content{
+	width: 100%;
+	position: absolute;
+	bottom: 0px;
+	z-index: 3;
+}
+.text-content h3{
+	font-weight: 600;
+	font-size: 25px;
+	color: #ffffff;
+	margin: 0px;
+	text-align: center;
+}
+.text-content p{
+	text-align: center;
+	color: #ffffff;
+	margin: 0px;
+	padding-bottom: 10px;
+}
+.profile-card-5 .filter{
+	border-radius: 6px;
+	position: absolute;
+	background-color: rgba(0, 0, 0, 0.76);
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	opacity: 0;
+	z-index: 2;
+}
+.social-line {
+	background: rgba(0,0,0,0.5);
+	border-radius: 6px 6px 0px 0px;
+	padding: 5px 0px;
+}
+.social-line ul{
+	text-align: center;
+}
+.social-line ul li{
+	display: inline-block;
+	width: 32px;
+	height: 32px;
+	line-height: 32px;
+}
+.social-line ul li a{
+	color: #ffffff;
+	font-size: 18px;
+}
+
+/* ----------- Flip Card ----------- */
+
+.image-flip:hover .back-b,
+.image-flip.hover .back-b{
+	transform: rotateX(0deg);
+	border-radius: .25rem;
+}
+.image-flip:hover .front-A,
+.image-flip.hover .front-A{
+	transform: rotateX(180deg);
+}
+.flip-team{
+	transition: 1s;
+	transform-style: preserve-3d;
+	position: relative;
+}
+.front-A{
+	position: relative;
+	transform: rotateX(0deg);
+	z-index: 2;
+	margin-bottom: 30px;
+}
+.back-b{
+	position: absolute;
+	top: 0;
+	left: 0;
+	background: white;
+	transform: rotateX(-180deg);
+	box-shadow: 5px 7px 9px -4px rgb(158, 158, 158);
+}
+.front-A,
+.back-b{
+	backface-visibility: hidden;
+	transition: 1s;
+	transform-style: preserve-3d;
+}
+
+.bor-no{
+	border: none;
+}
+
+.back-b .card {
+	padding: 15px;
+}
+.back-b .card h4.card-title{
+	font-size: 20px;
+}
+.back-b .card p.card-text{
+	line-height: 24px;
+}
+
+.list-inline li a{
+	display: block;
+	width: 32px;
+	height: 32px;
+	padding: 8px 0px;
+	text-align: center;
+	background: #333333;
+	border-radius: 6px;
+	color: #ffffff;
+}
+.list-inline li a:hover{
+	background: #c8c8c8;
+}
